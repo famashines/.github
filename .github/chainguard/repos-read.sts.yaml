@@ -1,0 +1,19 @@
+issuer: https://token.actions.githubusercontent.com
+subject_pattern: "repo:famashines(@[0-9]+)?/[^:]+:.+"
+claim_pattern:
+  repository_owner: famashines
+permissions:
+  contents: read
+repositories:
+  - ai-systems-contracts
+  - ai-systems-kit
+  - the-vps-contracts
+  - the-vps-schemas
+  - ai-systems-agent-manager
+  - ai-systems-ai-proxy
+  - ai-systems-api-gateway
+  - ai-systems-budget
+  - ai-systems-orchestration
+  - ai-systems-projections
+  - ai-systems-prompt-studio
+  - ai-systems-socket-gateway
