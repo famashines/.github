@@ -1,0 +1,9 @@
+issuer: https://token.actions.githubusercontent.com
+subject_pattern: "repo:famashines(@[0-9]+)?/ai-systems-audit-trace(@[0-9]+)?:ref:refs/heads/main"
+claim_pattern:
+  repository_owner: famashines
+  job_workflow_ref: "famashines/ai-systems-audit-trace/\\.github/workflows/ci\\.yml@refs/heads/main"
+permissions:
+  contents: read
+repositories:
+  - gitops
