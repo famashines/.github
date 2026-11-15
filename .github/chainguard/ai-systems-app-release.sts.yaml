@@ -1,0 +1,9 @@
+issuer: https://token.actions.githubusercontent.com
+subject_pattern: "repo:famashines(@[0-9]+)?/ai-systems-app(@[0-9]+)?:ref:refs/heads/main"
+claim_pattern:
+  repository_owner: famashines
+  job_workflow_ref: "famashines/ai-systems-app/\\.github/workflows/release\\.yml@refs/heads/main"
+permissions:
+  contents: write
+repositories:
+  - ai-systems-app
